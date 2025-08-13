@@ -1,0 +1,12 @@
+fastapi 
+uvicorn 
+langchain 
+langchain-community 
+langchain-groq 
+langchain-huggingface 
+chromadb 
+pypdf 
+duckduckgo-search 
+python-dotenv
+bs4
+python-multipart
