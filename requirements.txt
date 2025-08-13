@@ -10,3 +10,4 @@ duckduckgo-search
 python-dotenv
 bs4
 python-multipart
+sentence-transformers
